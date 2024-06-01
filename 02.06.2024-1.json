@@ -1,0 +1,25 @@
+{
+    "name": "Samantha Bender",
+    "age": 40,
+    "address": {
+        "street": "Julia Vista",
+        "city": "Joshuaberg",
+        "state": "Mississippi",
+        "zip": "12795"
+    },
+    "contact": {
+        "phone": "(324)382-5238",
+        "servicePhone": "800581068"
+    },
+    "birthday": "1985-07-07",
+    "ip": "186.119.112.18",
+    "foo": "bar",
+    "profile": {
+        "about": "Effect they involve author. Read allow fire fund radio concern. While mother past enjoy.\nSport positive maybe weight project purpose. Dog hear tend. Nothing my brother loss think agree stock.",
+        "bio": "Race point arm determine. Care friend power your score. Say item loss spend."
+    },
+    "currency": [
+        "YER",
+        "Yemeni rial"
+    ]
+}
