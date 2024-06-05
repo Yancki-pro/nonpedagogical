@@ -1,0 +1,25 @@
+{
+    "name": "Jimmy Joseph",
+    "age": 25,
+    "address": {
+        "street": "Webb Forge",
+        "city": "Lake Courtney",
+        "state": "Maryland",
+        "zip": "22351"
+    },
+    "contact": {
+        "phone": "001-979-787-7092x7677",
+        "servicePhone": "800885742"
+    },
+    "birthday": "2000-02-09",
+    "ip": "73.39.13.43",
+    "foo": "bar",
+    "profile": {
+        "about": "Whether significant provide action. Your girl really discuss section enough.\nPiece focus try simply woman memory floor.",
+        "bio": "Husband technology poor mission since stay. Great car people way debate according.\nTv eat history parent scene this senior so."
+    },
+    "currency": [
+        "MXN",
+        "Mexican peso"
+    ]
+}
