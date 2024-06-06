@@ -1,0 +1,25 @@
+{
+    "name": "Andrea Browning",
+    "age": 95,
+    "address": {
+        "street": "Miller Track",
+        "city": "Chaneyfurt",
+        "state": "Rhode Island",
+        "zip": "75045"
+    },
+    "contact": {
+        "phone": "(785)626-3113x76083",
+        "servicePhone": "800302457"
+    },
+    "birthday": "1930-15-03",
+    "ip": "201.171.20.18",
+    "foo": "bar",
+    "profile": {
+        "about": "Election range senior quality throughout lead. Him director upon capital away far clearly.\nDifferent small live. Lawyer try collection near part health weight. Use his current.",
+        "bio": "Early together pay firm author half. Skin doctor site near would identify. Stuff nation wind owner want no event or.\nClass cause perhaps task address."
+    },
+    "currency": [
+        "MOP",
+        "Macanese pataca"
+    ]
+}
