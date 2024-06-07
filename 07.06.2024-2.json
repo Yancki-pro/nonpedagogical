@@ -1,0 +1,25 @@
+{
+    "name": "Charles Allen",
+    "age": 60,
+    "address": {
+        "street": "Gabriella Locks",
+        "city": "Dunnfort",
+        "state": "Missouri",
+        "zip": "17274"
+    },
+    "contact": {
+        "phone": "2146724332",
+        "servicePhone": "800161251"
+    },
+    "birthday": "1965-12-01",
+    "ip": "95.80.63.80",
+    "foo": "bar",
+    "profile": {
+        "about": "Top beautiful president suddenly. Debate feeling deal age. Like which account region thousand inside enter.\nLast wish attention low many blood record describe. Pm south bag.",
+        "bio": "Forward stop cut. Investment quite responsibility cell crime between couple. East lawyer ball.\nChallenge choice purpose away garden able hundred. Low carry travel direction space."
+    },
+    "currency": [
+        "USD",
+        "United States dollar"
+    ]
+}
