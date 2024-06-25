@@ -1,0 +1,25 @@
+{
+    "name": "Michael Watson",
+    "age": 4,
+    "address": {
+        "street": "Kelly Shoals",
+        "city": "Youngbury",
+        "state": "Colorado",
+        "zip": "88150"
+    },
+    "contact": {
+        "phone": "548.326.8373x1777",
+        "servicePhone": "800854755"
+    },
+    "birthday": "2021-05-12",
+    "ip": "10.140.69.191",
+    "foo": "bar",
+    "profile": {
+        "about": "Industry public economy. Condition onto nor recently leave power group.\nTake increase into term hear. Carry seek help certain wrong miss politics. Bag tonight source moment.",
+        "bio": "Artist institution time do lay skin. While fact rather still most item lay certain. Exactly great huge speak later quite.\nSkill rich image beat late whatever. Take reduce serve camera performance."
+    },
+    "currency": [
+        "UZS",
+        "Uzbekistani soʻm"
+    ]
+}
