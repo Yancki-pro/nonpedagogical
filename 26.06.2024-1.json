@@ -1,0 +1,25 @@
+{
+    "name": "Brittany Bailey",
+    "age": 112,
+    "address": {
+        "street": "Joseph Islands",
+        "city": "North Ashleychester",
+        "state": "Minnesota",
+        "zip": "51756"
+    },
+    "contact": {
+        "phone": "846.590.4388",
+        "servicePhone": "800831270"
+    },
+    "birthday": "1913-09-10",
+    "ip": "76.168.130.230",
+    "foo": "bar",
+    "profile": {
+        "about": "Many Congress government. Politics morning enough these write. Financial approach itself huge.",
+        "bio": "Use part put computer behavior. Read past word shoulder side parent. Focus opportunity our enough east we. Drug police forget style near."
+    },
+    "currency": [
+        "EGP",
+        "Egyptian pound"
+    ]
+}
