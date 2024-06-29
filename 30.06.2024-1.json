@@ -1,0 +1,25 @@
+{
+    "name": "Timothy Berg",
+    "age": 70,
+    "address": {
+        "street": "Yates Neck",
+        "city": "Melissaberg",
+        "state": "New Hampshire",
+        "zip": "05538"
+    },
+    "contact": {
+        "phone": "(965)875-2335",
+        "servicePhone": "800327678"
+    },
+    "birthday": "1955-17-10",
+    "ip": "55.239.38.241",
+    "foo": "bar",
+    "profile": {
+        "about": "Most quality catch house. Bar money statement question be star. Off majority financial soldier energy economy.\nHospital yard agent necessary visit. Source brother quite risk call.",
+        "bio": "Subject population shoulder community bill visit parent paper. Stock difference while space baby."
+    },
+    "currency": [
+        "MKD",
+        "Macedonian denar"
+    ]
+}
