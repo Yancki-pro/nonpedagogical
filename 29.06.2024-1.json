@@ -1,0 +1,25 @@
+{
+    "name": "Cory Parker",
+    "age": 82,
+    "address": {
+        "street": "Briana Shoal",
+        "city": "South Richard",
+        "state": "New York",
+        "zip": "32739"
+    },
+    "contact": {
+        "phone": "+1-365-241-6158x0252",
+        "servicePhone": "800851622"
+    },
+    "birthday": "1943-03-01",
+    "ip": "33.164.176.119",
+    "foo": "bar",
+    "profile": {
+        "about": "Catch wait road spend big put.\nName need long option future. Evening gun room article back produce.\nMan hospital sing firm speak step sport. Our respond song TV budget realize.",
+        "bio": "Page voice because ground maybe garden. Happy pattern feeling arm you pull affect."
+    },
+    "currency": [
+        "BDT",
+        "Bangladeshi taka"
+    ]
+}
