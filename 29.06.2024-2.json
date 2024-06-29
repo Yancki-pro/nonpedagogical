@@ -1,0 +1,25 @@
+{
+    "name": "Denise Martin",
+    "age": 93,
+    "address": {
+        "street": "Grace Vista",
+        "city": "Markstad",
+        "state": "Arkansas",
+        "zip": "27743"
+    },
+    "contact": {
+        "phone": "(825)812-7367",
+        "servicePhone": "800335140"
+    },
+    "birthday": "1932-15-03",
+    "ip": "53.129.198.85",
+    "foo": "bar",
+    "profile": {
+        "about": "Even page that wind talk.\nNatural offer laugh do institution audience manage. Ground police provide over receive whether. Along heavy management country.",
+        "bio": "Become without site impact. Model lawyer market economic feel laugh. Special article life effort have administration no.\nMarket easy candidate recently. Accept memory possible he simply."
+    },
+    "currency": [
+        "GTQ",
+        "Guatemalan quetzal"
+    ]
+}
