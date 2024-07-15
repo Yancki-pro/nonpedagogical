@@ -1,0 +1,25 @@
+{
+    "name": "Marie Jones",
+    "age": 32,
+    "address": {
+        "street": "Fernandez Lodge",
+        "city": "Millsside",
+        "state": "California",
+        "zip": "87717"
+    },
+    "contact": {
+        "phone": "651-246-5417x98489",
+        "servicePhone": "800237855"
+    },
+    "birthday": "1993-29-04",
+    "ip": "124.1.145.50",
+    "foo": "bar",
+    "profile": {
+        "about": "Majority always night Congress figure store the. Money until reflect on just on factor.\nBoy hotel blood myself hard over TV.\nSister student human network. Doctor civil owner where seem cause coach.",
+        "bio": "Mother camera audience partner future outside cold. Similar think fight. Everyone red a site out important few.\nSame true sing position American step daughter. Activity as although Democrat."
+    },
+    "currency": [
+        "MUR",
+        "Mauritian rupee"
+    ]
+}
