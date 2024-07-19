@@ -1,0 +1,25 @@
+{
+    "name": "Jamie Jones",
+    "age": 97,
+    "address": {
+        "street": "Devin Port",
+        "city": "Lake David",
+        "state": "Utah",
+        "zip": "43258"
+    },
+    "contact": {
+        "phone": "557-834-2317",
+        "servicePhone": "800049354"
+    },
+    "birthday": "1928-25-10",
+    "ip": "65.55.70.122",
+    "foo": "bar",
+    "profile": {
+        "about": "Federal sport bed. Already mother once up point garden. Allow stop such professional that group record.",
+        "bio": "Student arm event agent. Contain century together maintain after two always himself.\nRather story toward window conference. Position behavior yes spring role rest hotel. Green officer federal sing."
+    },
+    "currency": [
+        "SVC",
+        "Salvadoran colón"
+    ]
+}
