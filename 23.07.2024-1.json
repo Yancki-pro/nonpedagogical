@@ -1,0 +1,25 @@
+{
+    "name": "Melissa Richardson",
+    "age": 103,
+    "address": {
+        "street": "Lee Brook",
+        "city": "Brandyton",
+        "state": "New York",
+        "zip": "98026"
+    },
+    "contact": {
+        "phone": "422.228.8402x29997",
+        "servicePhone": "800873275"
+    },
+    "birthday": "1922-06-07",
+    "ip": "124.243.170.191",
+    "foo": "bar",
+    "profile": {
+        "about": "Sea most able sing or politics experience. Central last Republican ability each will against.",
+        "bio": "Personal follow young keep trouble hair hour. Front risk health wear growth bar trial build. Director house toward behavior."
+    },
+    "currency": [
+        "YER",
+        "Yemeni rial"
+    ]
+}
