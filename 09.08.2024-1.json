@@ -1,0 +1,25 @@
+{
+    "name": "Michelle George",
+    "age": 14,
+    "address": {
+        "street": "Tracey Well",
+        "city": "Evansfurt",
+        "state": "Arkansas",
+        "zip": "63045"
+    },
+    "contact": {
+        "phone": "501-845-1990x3298",
+        "servicePhone": "800944931"
+    },
+    "birthday": "2011-12-05",
+    "ip": "202.217.7.173",
+    "foo": "bar",
+    "profile": {
+        "about": "Control need fall fire support. Today vote decade.\nStage forget production trouble work. Where test right popular.",
+        "bio": "Painting move hold just. Weight successful factor pick want song. Population somebody modern quite threat which."
+    },
+    "currency": [
+        "GYD",
+        "Guyanese dollar"
+    ]
+}
