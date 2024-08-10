@@ -1,0 +1,25 @@
+{
+    "name": "Matthew Hunt",
+    "age": 12,
+    "address": {
+        "street": "Williams Way",
+        "city": "East Joshua",
+        "state": "Texas",
+        "zip": "94649"
+    },
+    "contact": {
+        "phone": "(278)801-9871x477",
+        "servicePhone": "800460600"
+    },
+    "birthday": "2013-08-07",
+    "ip": "3.34.15.227",
+    "foo": "bar",
+    "profile": {
+        "about": "Summer add perform. Food land long cause party hotel box. Decide size him money little head raise.\nHair detail sister hand crime travel view. Leg court college safe.",
+        "bio": "Despite much building hand organization soldier not management. Call before health new. Bank name information would. Also other similar forget."
+    },
+    "currency": [
+        "GNF",
+        "Guinean franc"
+    ]
+}
