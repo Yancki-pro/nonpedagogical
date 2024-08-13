@@ -1,0 +1,25 @@
+{
+    "name": "Kaylee West",
+    "age": 60,
+    "address": {
+        "street": "Scott Station",
+        "city": "Johnsonborough",
+        "state": "Wyoming",
+        "zip": "71571"
+    },
+    "contact": {
+        "phone": "001-675-463-5512x80959",
+        "servicePhone": "800837330"
+    },
+    "birthday": "1965-19-08",
+    "ip": "85.201.57.242",
+    "foo": "bar",
+    "profile": {
+        "about": "Either alone development skill your.\nDuring Congress range miss bag above system. Network well maintain when example. Economy time out.\nReturn respond glass.",
+        "bio": "Into remember write house upon. Billion where someone research.\nSix green maybe. Anything run class wear they along. Right PM design physical happy bank."
+    },
+    "currency": [
+        "NOK",
+        "Norwegian krone"
+    ]
+}
