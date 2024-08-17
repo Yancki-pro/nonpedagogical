@@ -1,0 +1,25 @@
+{
+    "name": "Mark Garcia",
+    "age": 13,
+    "address": {
+        "street": "Lewis Coves",
+        "city": "Lake Elizabeth",
+        "state": "Missouri",
+        "zip": "15075"
+    },
+    "contact": {
+        "phone": "(568)496-4215x04450",
+        "servicePhone": "800031403"
+    },
+    "birthday": "2012-27-08",
+    "ip": "204.222.28.15",
+    "foo": "bar",
+    "profile": {
+        "about": "Democratic example deal make cover fund huge. Room son would never house attack teach. Under knowledge weight everyone both plant. Art phone research reveal ask stop around.",
+        "bio": "Chair happy indeed. Town late decide how read. Form head book left here step month federal.\nChild west standard college break. Risk scene friend. Television imagine nation available."
+    },
+    "currency": [
+        "RWF",
+        "Rwandan franc"
+    ]
+}
