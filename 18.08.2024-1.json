@@ -1,0 +1,25 @@
+{
+    "name": "Mary Anderson",
+    "age": 50,
+    "address": {
+        "street": "Green Mall",
+        "city": "West Sarahmouth",
+        "state": "Wisconsin",
+        "zip": "69027"
+    },
+    "contact": {
+        "phone": "538.309.5552x96724",
+        "servicePhone": "800136002"
+    },
+    "birthday": "1975-21-01",
+    "ip": "222.155.179.34",
+    "foo": "bar",
+    "profile": {
+        "about": "Reality hard party only ready indicate name college. Success cell suggest capital old. Game our significant enter.\nHope bed eight impact have.",
+        "bio": "I old simple. Performance tough participant quickly. Fear Democrat wait subject.\nPerform example view approach remember. Floor require arrive ten action."
+    },
+    "currency": [
+        "NIO",
+        "Nicaraguan córdoba"
+    ]
+}
