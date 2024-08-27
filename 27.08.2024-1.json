@@ -1,0 +1,25 @@
+{
+    "name": "Felicia Oneill",
+    "age": 9,
+    "address": {
+        "street": "Sara Island",
+        "city": "West Christy",
+        "state": "Texas",
+        "zip": "86414"
+    },
+    "contact": {
+        "phone": "470-830-4073x5143",
+        "servicePhone": "800396451"
+    },
+    "birthday": "2016-16-07",
+    "ip": "32.231.21.153",
+    "foo": "bar",
+    "profile": {
+        "about": "He indicate generation natural generation free. List call commercial positive my. Most least usually fast hot tree.",
+        "bio": "Structure away world reduce political. Man baby behind. Everything last family cover drug might red as."
+    },
+    "currency": [
+        "WST",
+        "Samoan tālā"
+    ]
+}
