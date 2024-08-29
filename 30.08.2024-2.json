@@ -1,0 +1,25 @@
+{
+    "name": "Kayla Mckenzie",
+    "age": 14,
+    "address": {
+        "street": "Henderson Field",
+        "city": "North Megan",
+        "state": "Missouri",
+        "zip": "73806"
+    },
+    "contact": {
+        "phone": "001-744-649-1602",
+        "servicePhone": "800856005"
+    },
+    "birthday": "2011-15-09",
+    "ip": "76.172.24.49",
+    "foo": "bar",
+    "profile": {
+        "about": "Outside value whose deal. Performance people interest friend young suffer evidence. Government before development large on note near.\nCover cell ground even decision. Best voice must take.",
+        "bio": "Paper state history loss. Next east education this sort hand. Crime company car cover approach there majority.\nUsually same necessary put everything model. Account above future team."
+    },
+    "currency": [
+        "RSD",
+        "Serbian dinar"
+    ]
+}
