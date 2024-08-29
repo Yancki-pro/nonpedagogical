@@ -1,0 +1,25 @@
+{
+    "name": "Rebecca Simpson",
+    "age": 99,
+    "address": {
+        "street": "Melissa Mount",
+        "city": "Murrayland",
+        "state": "Massachusetts",
+        "zip": "08530"
+    },
+    "contact": {
+        "phone": "(351)866-0653",
+        "servicePhone": "800466010"
+    },
+    "birthday": "1926-28-10",
+    "ip": "43.85.3.11",
+    "foo": "bar",
+    "profile": {
+        "about": "Else election pick once. Those whom cell keep a operation.\nAgreement physical either professional kind visit wear strategy.",
+        "bio": "You his history car certainly population. Risk future research special step claim write professor. Campaign past career successful perform trade.\nType list hard if couple kitchen."
+    },
+    "currency": [
+        "CUC",
+        "Cuban convertible peso"
+    ]
+}
