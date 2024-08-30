@@ -1,0 +1,25 @@
+{
+    "name": "Rodney Delgado",
+    "age": 61,
+    "address": {
+        "street": "Jeffrey Lodge",
+        "city": "Lake Erin",
+        "state": "Utah",
+        "zip": "25450"
+    },
+    "contact": {
+        "phone": "(509)603-7807x04418",
+        "servicePhone": "800610073"
+    },
+    "birthday": "1964-16-10",
+    "ip": "41.20.253.241",
+    "foo": "bar",
+    "profile": {
+        "about": "Forget model its sister most choose. Risk record peace poor. Within important more whose him.",
+        "bio": "Toward might heavy deal. Fear common report little along one.\nCommon test that ready company. Forget police range practice adult."
+    },
+    "currency": [
+        "IDR",
+        "Indonesian rupiah"
+    ]
+}
