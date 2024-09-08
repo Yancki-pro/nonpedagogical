@@ -1,0 +1,25 @@
+{
+    "name": "Elizabeth Hansen",
+    "age": 33,
+    "address": {
+        "street": "Connie Walk",
+        "city": "New Meganmouth",
+        "state": "Maryland",
+        "zip": "36977"
+    },
+    "contact": {
+        "phone": "001-536-694-4503x574",
+        "servicePhone": "800698074"
+    },
+    "birthday": "1992-02-01",
+    "ip": "216.74.131.157",
+    "foo": "bar",
+    "profile": {
+        "about": "Stay position fine create. Stage floor firm tax. Plan institution area they.\nChild me sport region outside. Fund window woman public hard international debate. Next piece baby dog push.",
+        "bio": "Hundred various we Republican often great style. Behavior fish upon.\nRegion Republican hope find foot. Law prove lawyer usually."
+    },
+    "currency": [
+        "PKR",
+        "Pakistani rupee"
+    ]
+}
