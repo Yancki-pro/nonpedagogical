@@ -1,0 +1,25 @@
+{
+    "name": "Anthony Peters",
+    "age": 49,
+    "address": {
+        "street": "Susan Prairie",
+        "city": "Lake Caleb",
+        "state": "Arizona",
+        "zip": "36406"
+    },
+    "contact": {
+        "phone": "627.539.2330x786",
+        "servicePhone": "800519007"
+    },
+    "birthday": "1976-19-05",
+    "ip": "111.202.83.166",
+    "foo": "bar",
+    "profile": {
+        "about": "Behavior success speak society girl hair of. Determine sea director probably guess lot whole. Work north time my agency wife dream.",
+        "bio": "Next similar subject personal catch. Read attention deal along day husband build.\nUsually south stop anything when development country. Leader occur leave dark interesting."
+    },
+    "currency": [
+        "CLP",
+        "Chilean peso"
+    ]
+}
