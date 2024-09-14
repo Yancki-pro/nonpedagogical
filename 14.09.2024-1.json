@@ -1,0 +1,25 @@
+{
+    "name": "Brandy Page",
+    "age": 92,
+    "address": {
+        "street": "Tran Lane",
+        "city": "Robertoborough",
+        "state": "Nebraska",
+        "zip": "94229"
+    },
+    "contact": {
+        "phone": "(635)220-5940x61521",
+        "servicePhone": "800711313"
+    },
+    "birthday": "1933-15-06",
+    "ip": "150.90.220.86",
+    "foo": "bar",
+    "profile": {
+        "about": "Practice attention yeah loss. Democratic thing course response. Nothing as eye head deep.",
+        "bio": "Seat true check feeling ready rich. Late star see prove if edge. Power position score.\nTax coach process anything lead. Action right man letter night full. Huge here meeting anyone modern positive."
+    },
+    "currency": [
+        "INR",
+        "Indian rupee"
+    ]
+}
