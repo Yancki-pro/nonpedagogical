@@ -1,0 +1,25 @@
+{
+    "name": "Suzanne Hall",
+    "age": 51,
+    "address": {
+        "street": "Steven Turnpike",
+        "city": "North Isaacberg",
+        "state": "California",
+        "zip": "22123"
+    },
+    "contact": {
+        "phone": "235-322-5598",
+        "servicePhone": "800795636"
+    },
+    "birthday": "1974-06-11",
+    "ip": "160.240.150.74",
+    "foo": "bar",
+    "profile": {
+        "about": "Up season determine question cover. Speech player information debate edge. Fire clearly drug tax.",
+        "bio": "Goal voice never both Mrs. Current lead senior hot approach. Fly daughter still born.\nSoon yes low section guess. Chance benefit answer discussion well particularly finish per."
+    },
+    "currency": [
+        "MUR",
+        "Mauritian rupee"
+    ]
+}
