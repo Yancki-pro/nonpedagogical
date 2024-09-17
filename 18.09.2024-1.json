@@ -1,0 +1,25 @@
+{
+    "name": "Deborah Reid",
+    "age": 15,
+    "address": {
+        "street": "Hernandez Islands",
+        "city": "West Alexisview",
+        "state": "Arizona",
+        "zip": "43901"
+    },
+    "contact": {
+        "phone": "+1-312-446-7215x39054",
+        "servicePhone": "800282298"
+    },
+    "birthday": "2010-25-03",
+    "ip": "166.254.219.129",
+    "foo": "bar",
+    "profile": {
+        "about": "Boy difficult weight piece modern. Race meeting money.\nReduce truth word edge sound. Make enter begin radio.\nMusic question test pay one.",
+        "bio": "Attack old least common rise full that. Tree tree role nor that company prevent.\nMiddle along away bring however according. Account magazine make friend."
+    },
+    "currency": [
+        "HNL",
+        "Honduran lempira"
+    ]
+}
