@@ -1,0 +1,25 @@
+{
+    "name": "Jacqueline Rivera",
+    "age": 37,
+    "address": {
+        "street": "William Valley",
+        "city": "Scottton",
+        "state": "New York",
+        "zip": "47785"
+    },
+    "contact": {
+        "phone": "958-205-6543x054",
+        "servicePhone": "800135179"
+    },
+    "birthday": "1988-25-12",
+    "ip": "56.9.216.213",
+    "foo": "bar",
+    "profile": {
+        "about": "Stuff itself break four wide middle soon. Throw fall think reason do computer. Region probably high cut time company still.",
+        "bio": "Stuff their enter test. It medical many condition third middle part station.\nOil action chance but. Discover win sister firm five serve budget. Reveal method stage effect."
+    },
+    "currency": [
+        "CUP",
+        "Cuban peso"
+    ]
+}
