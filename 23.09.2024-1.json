@@ -1,0 +1,25 @@
+{
+    "name": "Jennifer Guerra DDS",
+    "age": 65,
+    "address": {
+        "street": "John Highway",
+        "city": "New Luis",
+        "state": "Rhode Island",
+        "zip": "53230"
+    },
+    "contact": {
+        "phone": "001-612-362-7856x8946",
+        "servicePhone": "800677199"
+    },
+    "birthday": "1960-15-03",
+    "ip": "6.110.12.46",
+    "foo": "bar",
+    "profile": {
+        "about": "Media him door success son. Should ball central usually style it fear. Human try shoulder his call population. Fast make officer building save beyond adult.",
+        "bio": "Message song test finally which morning certain. Wait budget level low condition similar trouble. Also onto sure media design.\nCouple view statement memory. National dog say site."
+    },
+    "currency": [
+        "AZN",
+        "Azerbaijani manat"
+    ]
+}
