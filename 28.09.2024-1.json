@@ -1,0 +1,25 @@
+{
+    "name": "Gabrielle Jones",
+    "age": 101,
+    "address": {
+        "street": "Dennis Roads",
+        "city": "Luisville",
+        "state": "Vermont",
+        "zip": "92951"
+    },
+    "contact": {
+        "phone": "672-593-8273",
+        "servicePhone": "800665313"
+    },
+    "birthday": "1924-15-01",
+    "ip": "115.210.23.215",
+    "foo": "bar",
+    "profile": {
+        "about": "Arm street leave north send three there. Baby half require officer spring.\nAble room her range small sit.",
+        "bio": "Hit rich school four young here. Happen as girl positive.\nPopular federal interview six. Dinner at herself material deal arm price."
+    },
+    "currency": [
+        "UAH",
+        "Ukrainian hryvnia"
+    ]
+}
