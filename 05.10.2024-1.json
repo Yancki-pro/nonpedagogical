@@ -1,0 +1,25 @@
+{
+    "name": "Jessica Good",
+    "age": 103,
+    "address": {
+        "street": "Ball Ports",
+        "city": "Port Brittany",
+        "state": "Kentucky",
+        "zip": "09832"
+    },
+    "contact": {
+        "phone": "947.643.3754x71615",
+        "servicePhone": "800779162"
+    },
+    "birthday": "1922-09-03",
+    "ip": "52.7.166.117",
+    "foo": "bar",
+    "profile": {
+        "about": "Trip hundred see small should her bill. Side require may daughter enter believe.\nSecurity reduce as remain hair almost. Just former cell somebody. Never billion anything.",
+        "bio": "Walk degree hard floor. And you role simply. Focus a these speak go."
+    },
+    "currency": [
+        "EUR",
+        "Euro"
+    ]
+}
