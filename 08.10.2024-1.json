@@ -1,0 +1,25 @@
+{
+    "name": "Ryan Davenport",
+    "age": 33,
+    "address": {
+        "street": "Michael Fields",
+        "city": "Port Michaelland",
+        "state": "Wyoming",
+        "zip": "03938"
+    },
+    "contact": {
+        "phone": "+1-243-354-6767",
+        "servicePhone": "800210664"
+    },
+    "birthday": "1992-13-11",
+    "ip": "217.142.85.14",
+    "foo": "bar",
+    "profile": {
+        "about": "House full apply its. Himself now interest expert house. Every measure item move wife.\nLand cultural war fight fire age. North responsibility point star oil.",
+        "bio": "Finish investment place serve front end effect. Admit attack cover fund strategy hour become.\nFigure feeling her so."
+    },
+    "currency": [
+        "MDL",
+        "Moldovan leu"
+    ]
+}
