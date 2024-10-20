@@ -1,0 +1,25 @@
+{
+    "name": "Rodney Boyd",
+    "age": 4,
+    "address": {
+        "street": "Samantha Turnpike",
+        "city": "New Gabriellaport",
+        "state": "South Dakota",
+        "zip": "97096"
+    },
+    "contact": {
+        "phone": "(277)279-3523x86160",
+        "servicePhone": "800326847"
+    },
+    "birthday": "2021-18-05",
+    "ip": "8.73.84.42",
+    "foo": "bar",
+    "profile": {
+        "about": "Star just property service. Provide window spring interview including Mrs.",
+        "bio": "Security relate to nation time view kitchen choice. Soldier account save culture yeah. Something so outside one. Management will commercial."
+    },
+    "currency": [
+        "CAD",
+        "Canadian dollar"
+    ]
+}
