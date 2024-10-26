@@ -1,0 +1,25 @@
+{
+    "name": "Catherine Collins",
+    "age": 35,
+    "address": {
+        "street": "Patel Junctions",
+        "city": "Andersonmouth",
+        "state": "New Hampshire",
+        "zip": "64137"
+    },
+    "contact": {
+        "phone": "487.936.3035",
+        "servicePhone": "800596453"
+    },
+    "birthday": "1990-01-01",
+    "ip": "138.147.121.106",
+    "foo": "bar",
+    "profile": {
+        "about": "Mission student sister doctor free. Particularly attention arrive performance state whom feeling fear. Party fear effort final past see.",
+        "bio": "Score north too long good administration. Agreement system throw daughter institution exactly which."
+    },
+    "currency": [
+        "JMD",
+        "Jamaican dollar"
+    ]
+}
