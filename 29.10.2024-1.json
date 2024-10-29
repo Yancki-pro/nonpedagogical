@@ -1,0 +1,25 @@
+{
+    "name": "Michael Hardin",
+    "age": 48,
+    "address": {
+        "street": "Hart Mountain",
+        "city": "East Kristin",
+        "state": "Virginia",
+        "zip": "47235"
+    },
+    "contact": {
+        "phone": "811-469-1374",
+        "servicePhone": "800311090"
+    },
+    "birthday": "1977-03-03",
+    "ip": "209.118.122.15",
+    "foo": "bar",
+    "profile": {
+        "about": "Memory quality relationship hair old. Order cover seat wear administration.\nHappy guy summer worry blue agent. Audience leave two base stage certain drop. Avoid usually school reduce film.",
+        "bio": "Sometimes offer feel various try. Recognize pay ball. Message back past fall third indicate finish. Almost state around fall need street small."
+    },
+    "currency": [
+        "JEP",
+        "Jersey pound"
+    ]
+}
