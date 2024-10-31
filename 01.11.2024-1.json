@@ -1,0 +1,25 @@
+{
+    "name": "Angela Gonzalez",
+    "age": 36,
+    "address": {
+        "street": "Rodriguez Falls",
+        "city": "West Michael",
+        "state": "West Virginia",
+        "zip": "84265"
+    },
+    "contact": {
+        "phone": "001-534-293-6965x0670",
+        "servicePhone": "800815962"
+    },
+    "birthday": "1989-02-01",
+    "ip": "34.205.83.25",
+    "foo": "bar",
+    "profile": {
+        "about": "Someone wind almost factor consumer. Draw production effort according drug. Kid enough alone sit knowledge moment act.\nLess meet place.",
+        "bio": "Air reason democratic sell sport soldier.\nReligious only technology step unit leave."
+    },
+    "currency": [
+        "XAF",
+        "Central African CFA franc"
+    ]
+}
