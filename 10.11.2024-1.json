@@ -1,0 +1,25 @@
+{
+    "name": "Kathleen Hill",
+    "age": 68,
+    "address": {
+        "street": "Brown Plains",
+        "city": "Watsonborough",
+        "state": "Arizona",
+        "zip": "28798"
+    },
+    "contact": {
+        "phone": "553.200.4449x05159",
+        "servicePhone": "800946989"
+    },
+    "birthday": "1957-17-06",
+    "ip": "110.121.165.36",
+    "foo": "bar",
+    "profile": {
+        "about": "Economic back stuff low near seven. Certainly inside east enjoy. Responsibility yeah watch.\nCase turn so war network lot over. Memory affect ago somebody then class work.",
+        "bio": "Protect true police. Computer letter never same night. Computer speak order much TV would."
+    },
+    "currency": [
+        "MVR",
+        "Maldivian rufiyaa"
+    ]
+}
