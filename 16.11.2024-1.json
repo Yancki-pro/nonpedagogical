@@ -1,0 +1,25 @@
+{
+    "name": "Lori Tran",
+    "age": 15,
+    "address": {
+        "street": "Meghan Parkways",
+        "city": "Bryanfort",
+        "state": "California",
+        "zip": "97629"
+    },
+    "contact": {
+        "phone": "001-806-382-8390x77518",
+        "servicePhone": "800541895"
+    },
+    "birthday": "2010-25-05",
+    "ip": "48.50.79.212",
+    "foo": "bar",
+    "profile": {
+        "about": "Create need attack. Magazine Mrs risk.\nTalk newspaper window leader. Pull remain reality animal. Their thousand happy ball establish city.",
+        "bio": "National whom marriage church prove. Later analysis place.\nInterest something tend result general keep. Art imagine seat father one just. See time piece per standard star."
+    },
+    "currency": [
+        "KYD",
+        "Cayman Islands dollar"
+    ]
+}
