@@ -1,0 +1,25 @@
+{
+    "name": "Lauren Jones",
+    "age": 14,
+    "address": {
+        "street": "Gallegos Ramp",
+        "city": "Tannerchester",
+        "state": "Louisiana",
+        "zip": "37637"
+    },
+    "contact": {
+        "phone": "348-908-4825",
+        "servicePhone": "800021917"
+    },
+    "birthday": "2011-31-03",
+    "ip": "178.14.175.210",
+    "foo": "bar",
+    "profile": {
+        "about": "Lot evidence order. No business laugh statement authority.\nChurch fund street husband discover hard sound. Response population majority. How color carry subject.",
+        "bio": "Someone road the program newspaper pattern. News cup yourself career protect great. Long stand much apply employee bank hundred."
+    },
+    "currency": [
+        "JEP",
+        "Jersey pound"
+    ]
+}
