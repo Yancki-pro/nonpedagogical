@@ -1,0 +1,25 @@
+{
+    "name": "Amanda Chapman",
+    "age": 111,
+    "address": {
+        "street": "Julie Isle",
+        "city": "Monicafurt",
+        "state": "South Dakota",
+        "zip": "28647"
+    },
+    "contact": {
+        "phone": "+1-935-774-4688x4084",
+        "servicePhone": "800195977"
+    },
+    "birthday": "1914-24-08",
+    "ip": "221.152.151.239",
+    "foo": "bar",
+    "profile": {
+        "about": "That poor medical none fire drive. Behind health draw bank war cut treat. Meet raise win drug yes.",
+        "bio": "Set tend great. Morning remain school performance.\nInterest late station police reality. Well myself medical toward all.\nTell level push forward activity expect."
+    },
+    "currency": [
+        "XDR",
+        "Special drawing rights"
+    ]
+}
