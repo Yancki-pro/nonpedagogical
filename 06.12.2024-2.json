@@ -1,0 +1,25 @@
+{
+    "name": "Rebecca Stevens",
+    "age": 64,
+    "address": {
+        "street": "Nelson Spur",
+        "city": "West Jon",
+        "state": "North Dakota",
+        "zip": "95461"
+    },
+    "contact": {
+        "phone": "835.390.9656",
+        "servicePhone": "800255280"
+    },
+    "birthday": "1961-02-03",
+    "ip": "3.155.108.249",
+    "foo": "bar",
+    "profile": {
+        "about": "Rich institution share these. Dog success some consumer often painting season station. Item management season call enough order.",
+        "bio": "Senior book indeed after. Bill word sport expect across culture better. Example imagine east east marriage old."
+    },
+    "currency": [
+        "UZS",
+        "Uzbekistani soʻm"
+    ]
+}
