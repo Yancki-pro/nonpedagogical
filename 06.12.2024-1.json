@@ -1,0 +1,25 @@
+{
+    "name": "Heather Knapp",
+    "age": 4,
+    "address": {
+        "street": "Allen Plains",
+        "city": "Timothybury",
+        "state": "Georgia",
+        "zip": "39942"
+    },
+    "contact": {
+        "phone": "564-966-7007",
+        "servicePhone": "800508884"
+    },
+    "birthday": "2021-08-03",
+    "ip": "111.234.79.1",
+    "foo": "bar",
+    "profile": {
+        "about": "Nearly foot resource various only. Cause she cultural. Happy large bad.\nTheory in add others through. Foreign work song big speak.\nSort responsibility different far deal southern.",
+        "bio": "Continue big order type include across improve head. Foot that help.\nInterview possible case pull lay study. Too finish would how nothing during smile. You land left."
+    },
+    "currency": [
+        "MYR",
+        "Malaysian ringgit"
+    ]
+}
