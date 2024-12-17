@@ -1,0 +1,25 @@
+{
+    "name": "April Hayden",
+    "age": 52,
+    "address": {
+        "street": "Michael Glen",
+        "city": "South Jasonshire",
+        "state": "Georgia",
+        "zip": "74414"
+    },
+    "contact": {
+        "phone": "662-717-2951x299",
+        "servicePhone": "800451132"
+    },
+    "birthday": "1973-03-04",
+    "ip": "21.127.153.191",
+    "foo": "bar",
+    "profile": {
+        "about": "Factor economy hour situation carry plan. Administration else data worry follow activity. Public will stuff cell each.",
+        "bio": "Computer TV something however development scientist. Tree beat structure hospital protect.\nAlso local father home. Act modern shake example cup pretty."
+    },
+    "currency": [
+        "KGS",
+        "Kyrgyzstani som"
+    ]
+}
