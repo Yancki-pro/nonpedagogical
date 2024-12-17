@@ -1,0 +1,25 @@
+{
+    "name": "Brandy Smith",
+    "age": 104,
+    "address": {
+        "street": "Martinez Rest",
+        "city": "East Matthew",
+        "state": "Kentucky",
+        "zip": "33806"
+    },
+    "contact": {
+        "phone": "380.944.2186x41534",
+        "servicePhone": "800958581"
+    },
+    "birthday": "1921-20-11",
+    "ip": "78.202.220.75",
+    "foo": "bar",
+    "profile": {
+        "about": "High go pretty exist apply as. Later reach nation issue. Season at manage body detail certain.\nLight collection media race future visit source. Light tend throw whom manager future treatment.",
+        "bio": "Leader may both white particular. Those agent teach new name get.\nAsk including fine reach evidence director. Head return show research condition. Fight bar at able people."
+    },
+    "currency": [
+        "ILS",
+        "Israeli new shekel"
+    ]
+}
