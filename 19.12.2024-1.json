@@ -1,0 +1,25 @@
+{
+    "name": "Jeff Bush",
+    "age": 104,
+    "address": {
+        "street": "David Divide",
+        "city": "Mooreshire",
+        "state": "Massachusetts",
+        "zip": "31393"
+    },
+    "contact": {
+        "phone": "846-823-4952",
+        "servicePhone": "800685752"
+    },
+    "birthday": "1921-13-02",
+    "ip": "52.39.128.124",
+    "foo": "bar",
+    "profile": {
+        "about": "Two off fear war. That affect whether build difficult ground near. Feeling list possible media perform actually loss play.\nChoice scene full budget. Go out item above activity surface.",
+        "bio": "Off note message them. Without these during. Organization federal toward floor upon white executive crime."
+    },
+    "currency": [
+        "KMF",
+        "Comorian franc"
+    ]
+}
