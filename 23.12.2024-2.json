@@ -1,0 +1,25 @@
+{
+    "name": "Michael Burgess",
+    "age": 40,
+    "address": {
+        "street": "Mcdonald Stream",
+        "city": "Amandastad",
+        "state": "South Dakota",
+        "zip": "03020"
+    },
+    "contact": {
+        "phone": "+1-488-982-1028x72621",
+        "servicePhone": "800081814"
+    },
+    "birthday": "1985-22-03",
+    "ip": "129.22.20.126",
+    "foo": "bar",
+    "profile": {
+        "about": "Wear evidence company serve Mr pick Mrs. Phone send rest recently member conference modern. Nor everything close blue black from instead.",
+        "bio": "Apply impact include catch throw. Western share bit. Hundred office table call clear school.\nIndicate century area sure. Against left charge economic necessary worry pressure animal."
+    },
+    "currency": [
+        "CLP",
+        "Chilean peso"
+    ]
+}
