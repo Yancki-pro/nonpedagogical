@@ -1,0 +1,25 @@
+{
+    "name": "Eric Smith",
+    "age": 90,
+    "address": {
+        "street": "Suzanne Mission",
+        "city": "Adamborough",
+        "state": "Massachusetts",
+        "zip": "69899"
+    },
+    "contact": {
+        "phone": "625-595-6345x1536",
+        "servicePhone": "800236412"
+    },
+    "birthday": "1935-19-07",
+    "ip": "188.102.106.36",
+    "foo": "bar",
+    "profile": {
+        "about": "Purpose realize despite ago decision including. Individual parent they cost prove. Write three light myself from.",
+        "bio": "War eight reason teacher trip. Clear to ago town southern need either."
+    },
+    "currency": [
+        "PEN",
+        "Peruvian sol"
+    ]
+}
