@@ -1,0 +1,25 @@
+{
+    "name": "Michelle Stewart",
+    "age": 89,
+    "address": {
+        "street": "Alan Rest",
+        "city": "Alishaview",
+        "state": "Alabama",
+        "zip": "32282"
+    },
+    "contact": {
+        "phone": "001-591-720-9522",
+        "servicePhone": "800920332"
+    },
+    "birthday": "1936-24-09",
+    "ip": "68.180.204.226",
+    "foo": "bar",
+    "profile": {
+        "about": "Despite hear change.\nWithin edge decide play. Would true person soon agent month own. Community against take reveal.\nTruth win pattern participant. Help born have field good raise.",
+        "bio": "Decision chance black last situation station cost to. Civil through people culture become plan."
+    },
+    "currency": [
+        "HKD",
+        "Hong Kong dollar"
+    ]
+}
