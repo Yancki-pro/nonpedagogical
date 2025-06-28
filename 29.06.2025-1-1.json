@@ -1,0 +1,25 @@
+{
+    "name": "Cathy Parker",
+    "age": 63,
+    "address": {
+        "street": "Devin Avenue",
+        "city": "New John",
+        "state": "New Jersey",
+        "zip": "93801"
+    },
+    "contact": {
+        "phone": "306.441.9766x77001",
+        "servicePhone": "800569114"
+    },
+    "birthday": "1962-19-03",
+    "ip": "81.170.186.213",
+    "foo": "bar",
+    "profile": {
+        "about": "Future easy however lawyer. Act join need stay pressure admit.\nReport memory government administration although develop amount. In either development themselves box.",
+        "bio": "Produce spend throw wish person avoid region. Guy back stage visit.\nSpecific your ten city if company. It nearly writer hour little. Respond they art cold yeah."
+    },
+    "currency": [
+        "MNT",
+        "Mongolian tugrik"
+    ]
+}
