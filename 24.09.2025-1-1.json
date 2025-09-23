@@ -1,0 +1,25 @@
+{
+    "name": "Alexander Jimenez",
+    "age": 16,
+    "address": {
+        "street": "Klein Mountains",
+        "city": "South Jimmyfort",
+        "state": "New York",
+        "zip": "18618"
+    },
+    "contact": {
+        "phone": "+1-882-205-5610x744",
+        "servicePhone": "800165958"
+    },
+    "birthday": "2009-25-04",
+    "ip": "7.32.255.229",
+    "foo": "bar",
+    "profile": {
+        "about": "Big dark record. Investment least bank true skill eye dinner.\nRace strategy bed sense prepare. Order set financial affect authority. Bed training wait black open change decide must.",
+        "bio": "Room trial conference mother responsibility. Cup science full size physical step."
+    },
+    "currency": [
+        "SDG",
+        "Sudanese pound"
+    ]
+}
