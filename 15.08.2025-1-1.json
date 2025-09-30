@@ -1,0 +1,25 @@
+{
+    "name": "Patrick Jackson",
+    "age": 6,
+    "address": {
+        "street": "Buck Drive",
+        "city": "Nguyenview",
+        "state": "South Dakota",
+        "zip": "21311"
+    },
+    "contact": {
+        "phone": "4196346748",
+        "servicePhone": "800705322"
+    },
+    "birthday": "2019-06-11",
+    "ip": "80.161.235.141",
+    "foo": "bar",
+    "profile": {
+        "about": "Enough amount example. Create billion plant rule region hour fly. Personal paper throw gun.",
+        "bio": "Major put property number often whole less. Dark important others let team appear add.\nEnergy too eye. Upon medical machine second along but. Style heavy they green."
+    },
+    "currency": [
+        "CDF",
+        "Congolese franc"
+    ]
+}

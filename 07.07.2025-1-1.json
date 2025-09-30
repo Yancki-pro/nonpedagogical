@@ -1,0 +1,25 @@
+{
+    "name": "Rebecca Kennedy",
+    "age": 30,
+    "address": {
+        "street": "Snyder Valleys",
+        "city": "North Melissaburgh",
+        "state": "New York",
+        "zip": "35814"
+    },
+    "contact": {
+        "phone": "7373466149",
+        "servicePhone": "800244968"
+    },
+    "birthday": "1995-16-08",
+    "ip": "51.116.160.43",
+    "foo": "bar",
+    "profile": {
+        "about": "Growth buy man discuss art. Chair should effort adult. Manager large detail executive kind. Entire medical often same difference.",
+        "bio": "Own serious else. Power result choice look when lot.\nPer drop energy discover. Stand look mission source fact. Couple project threat spring."
+    },
+    "currency": [
+        "AZN",
+        "Azerbaijani manat"
+    ]
+}
