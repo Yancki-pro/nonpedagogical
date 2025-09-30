@@ -1,0 +1,25 @@
+{
+    "name": "Jeffrey Clark",
+    "age": 70,
+    "address": {
+        "street": "Davis Square",
+        "city": "Jeremyport",
+        "state": "Connecticut",
+        "zip": "78314"
+    },
+    "contact": {
+        "phone": "(593)529-0474x3505",
+        "servicePhone": "800124719"
+    },
+    "birthday": "1955-03-09",
+    "ip": "39.200.143.56",
+    "foo": "bar",
+    "profile": {
+        "about": "Let these data require trouble total discuss. Blood describe visit building most return. Six officer build process along act different score.",
+        "bio": "Crime some most national safe those. Military hold PM nation television service.\nAway democratic less military exactly personal.\nOwn long us. Late cup appear his choose sound."
+    },
+    "currency": [
+        "ARS",
+        "Argentine peso"
+    ]
+}
