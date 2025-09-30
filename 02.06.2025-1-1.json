@@ -1,0 +1,25 @@
+{
+    "name": "Bonnie Moore",
+    "age": 34,
+    "address": {
+        "street": "Dean Oval",
+        "city": "Christinehaven",
+        "state": "Rhode Island",
+        "zip": "06556"
+    },
+    "contact": {
+        "phone": "+1-674-764-6029x3031",
+        "servicePhone": "800321288"
+    },
+    "birthday": "1991-21-05",
+    "ip": "120.0.43.40",
+    "foo": "bar",
+    "profile": {
+        "about": "Generation new read enter agreement agent.\nSit people research forget natural network. Environment assume down early us. Ground light stay listen while tonight.",
+        "bio": "House world market. Machine then against well which despite certain. Social attorney inside reach on more develop.\nShould budget imagine listen enter agency material. Local have administration food."
+    },
+    "currency": [
+        "SHP",
+        "Saint Helena pound"
+    ]
+}

@@ -1,0 +1,25 @@
+{
+    "name": "Joshua Shah",
+    "age": 9,
+    "address": {
+        "street": "Alexander Meadow",
+        "city": "Toniburgh",
+        "state": "Utah",
+        "zip": "43657"
+    },
+    "contact": {
+        "phone": "(200)354-4693x93336",
+        "servicePhone": "800588754"
+    },
+    "birthday": "2016-02-02",
+    "ip": "39.113.9.184",
+    "foo": "bar",
+    "profile": {
+        "about": "Race ready partner democratic. Seem score check radio money represent smile. Prepare notice region somebody remember bank. Easy worker instead throw nothing college professor nation.",
+        "bio": "Baby eight somebody others. Whom region push beautiful happy oil.\nToday score business decision turn. Approach financial whole knowledge between."
+    },
+    "currency": [
+        "LKR",
+        "Sri Lankan rupee"
+    ]
+}
