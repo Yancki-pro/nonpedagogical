@@ -1,0 +1,25 @@
+{
+    "name": "Bruce Hill",
+    "age": 112,
+    "address": {
+        "street": "Matthew Harbors",
+        "city": "Andrewshire",
+        "state": "Tennessee",
+        "zip": "35062"
+    },
+    "contact": {
+        "phone": "(581)336-3395x21293",
+        "servicePhone": "800411173"
+    },
+    "birthday": "1913-25-01",
+    "ip": "94.87.189.113",
+    "foo": "bar",
+    "profile": {
+        "about": "Seem election Democrat live hit check. Town do fund. Certainly group away too data.\nCare author letter pass daughter science. Less explain sell trouble reveal social image.",
+        "bio": "Four international red tonight plan two game. Work pressure least first. Best hot yes physical.\nTell dark current effort arrive west benefit. Traditional responsibility nearly bag."
+    },
+    "currency": [
+        "HRK",
+        "Croatian kuna"
+    ]
+}
