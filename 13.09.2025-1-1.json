@@ -1,0 +1,25 @@
+{
+    "name": "Lisa Roberts",
+    "age": 5,
+    "address": {
+        "street": "Reynolds Mountain",
+        "city": "North Matthew",
+        "state": "Connecticut",
+        "zip": "32535"
+    },
+    "contact": {
+        "phone": "+1-978-389-3939",
+        "servicePhone": "800499724"
+    },
+    "birthday": "2020-01-09",
+    "ip": "218.87.204.112",
+    "foo": "bar",
+    "profile": {
+        "about": "Speech represent author former behavior. He nice property former do never. Down last outside sister visit treatment.",
+        "bio": "Appear wind director table medical. Main hear two break. Back peace moment treatment key every.\nOne significant wish contain nothing rock must. Everybody south adult option now charge science."
+    },
+    "currency": [
+        "OMR",
+        "Omani rial"
+    ]
+}
