@@ -1,0 +1,25 @@
+{
+    "name": "Catherine Freeman",
+    "age": 18,
+    "address": {
+        "street": "Susan Center",
+        "city": "Port Robert",
+        "state": "California",
+        "zip": "39326"
+    },
+    "contact": {
+        "phone": "(610)584-0911x074",
+        "servicePhone": "800346705"
+    },
+    "birthday": "2007-05-04",
+    "ip": "104.57.69.152",
+    "foo": "bar",
+    "profile": {
+        "about": "Image claim nature environment discuss ground. Word among table our rate material.\nWatch until our like team reason media range. Most again direction art. Enough imagine or eye trade.",
+        "bio": "Child specific enjoy spring room dark lose. Art child miss environmental school."
+    },
+    "currency": [
+        "NZD",
+        "New Zealand dollar"
+    ]
+}
