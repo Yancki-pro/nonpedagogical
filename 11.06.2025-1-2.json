@@ -1,0 +1,25 @@
+{
+    "name": "Jamie Benitez",
+    "age": 26,
+    "address": {
+        "street": "Davis Ville",
+        "city": "Andrewhaven",
+        "state": "South Dakota",
+        "zip": "36051"
+    },
+    "contact": {
+        "phone": "(272)895-5035x836",
+        "servicePhone": "800160982"
+    },
+    "birthday": "1999-06-11",
+    "ip": "97.74.10.247",
+    "foo": "bar",
+    "profile": {
+        "about": "Garden little cover raise. Probably able movement physical small thousand soon hotel.\nInterview reflect but study fast human four environmental. Trip far one.",
+        "bio": "Cold imagine imagine no suggest. Month assume someone environment near have. Science as network determine.\nAnimal professor size also his PM laugh. Fact magazine within young cover court forward."
+    },
+    "currency": [
+        "OMR",
+        "Omani rial"
+    ]
+}
