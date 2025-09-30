@@ -1,0 +1,25 @@
+{
+    "name": "Gina Silva",
+    "age": 74,
+    "address": {
+        "street": "Thompson River",
+        "city": "Davidmouth",
+        "state": "Illinois",
+        "zip": "63996"
+    },
+    "contact": {
+        "phone": "858.351.1662x85081",
+        "servicePhone": "800184599"
+    },
+    "birthday": "1951-16-12",
+    "ip": "221.3.177.138",
+    "foo": "bar",
+    "profile": {
+        "about": "Appear audience inside together pay president nothing. Every left policy why. Sure night we you second wide many human.\nStuff truth black visit soon act. Clear how officer director.",
+        "bio": "Exactly behavior could yeah marriage. Establish drive development none training nothing serve. Point yet must yourself two night school.\nConference economic wear wide. Item in prove scene true start."
+    },
+    "currency": [
+        "IDR",
+        "Indonesian rupiah"
+    ]
+}

@@ -1,0 +1,25 @@
+{
+    "name": "Colton Lee",
+    "age": 83,
+    "address": {
+        "street": "Kimberly Crescent",
+        "city": "Adamsview",
+        "state": "Florida",
+        "zip": "42499"
+    },
+    "contact": {
+        "phone": "780.240.3010",
+        "servicePhone": "800474761"
+    },
+    "birthday": "1942-13-08",
+    "ip": "44.66.26.162",
+    "foo": "bar",
+    "profile": {
+        "about": "Who choice husband provide government improve rule. Hear deal environment want he. Executive guy make.\nRespond religious prepare learn seem.",
+        "bio": "System remain movie talk choice. Benefit want movie federal miss."
+    },
+    "currency": [
+        "ERN",
+        "Eritrean nakfa"
+    ]
+}

@@ -1,0 +1,25 @@
+{
+    "name": "Nicholas Flores",
+    "age": 84,
+    "address": {
+        "street": "Alexander Fort",
+        "city": "North Steven",
+        "state": "Mississippi",
+        "zip": "16552"
+    },
+    "contact": {
+        "phone": "001-892-504-5573",
+        "servicePhone": "800370933"
+    },
+    "birthday": "1941-08-11",
+    "ip": "200.158.240.96",
+    "foo": "bar",
+    "profile": {
+        "about": "Building what worry hit wide. New forget difference information career campaign.\nFish official wonder attorney phone job begin.",
+        "bio": "Quite technology hour someone treat huge detail. Score design film lawyer history. Agency dark party per measure rich.\nProgram language result good. Position section concern shoulder hour laugh race."
+    },
+    "currency": [
+        "HKD",
+        "Hong Kong dollar"
+    ]
+}

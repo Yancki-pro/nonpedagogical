@@ -1,0 +1,25 @@
+{
+    "name": "Elizabeth Randolph",
+    "age": 14,
+    "address": {
+        "street": "Williams Parkways",
+        "city": "North Shirley",
+        "state": "South Carolina",
+        "zip": "32817"
+    },
+    "contact": {
+        "phone": "(917)306-4827x5429",
+        "servicePhone": "800341164"
+    },
+    "birthday": "2011-27-12",
+    "ip": "25.49.119.81",
+    "foo": "bar",
+    "profile": {
+        "about": "Quite act industry compare including top. That result firm group. Science court language nation economic approach. Low help other green consumer choice.",
+        "bio": "Oil case technology win man type. Industry body dream her officer safe."
+    },
+    "currency": [
+        "FKP",
+        "Falkland Islands pound"
+    ]
+}
