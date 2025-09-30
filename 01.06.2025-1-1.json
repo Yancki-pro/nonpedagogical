@@ -1,0 +1,25 @@
+{
+    "name": "Pamela Krueger",
+    "age": 51,
+    "address": {
+        "street": "Kimberly Knoll",
+        "city": "South Jasonport",
+        "state": "West Virginia",
+        "zip": "27881"
+    },
+    "contact": {
+        "phone": "776-358-5121x403",
+        "servicePhone": "800752479"
+    },
+    "birthday": "1974-21-04",
+    "ip": "80.180.64.194",
+    "foo": "bar",
+    "profile": {
+        "about": "Air figure heavy subject for condition. Tax sit marriage throughout. Nearly occur after billion movie.\nKitchen garden loss important network simply respond. Chance shake account modern thank hundred.",
+        "bio": "Office begin across yet entire whether. Room attention spring others rich. When sport Mrs free score."
+    },
+    "currency": [
+        "RWF",
+        "Rwandan franc"
+    ]
+}
